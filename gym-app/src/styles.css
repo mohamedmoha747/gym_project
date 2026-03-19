@@ -1,0 +1,44 @@
+/* Global theme overrides */
+:root {
+  --bs-body-bg: #0a0a0f;
+  --bs-body-color: #f7f7f7;
+  --bs-emphasis-color: #f7f7f7;
+  --bs-emphasis-color-rgb: 247, 247, 247;
+  --bs-primary: #c62828;
+  --bs-secondary: #212121;
+  --bs-dark: #0d0d0d;
+  --bs-light: #f8f9fa;
+}
+
+body {
+  background: radial-gradient(circle at top, rgba(198, 40, 40, 0.25), transparent 55%),
+    radial-gradient(circle at bottom, rgba(16, 24, 32, 0.9), rgba(10, 10, 15, 1) 70%);
+  min-height: 100vh;
+  color: var(--bs-body-color);
+}
+
+a {
+  color: var(--bs-primary);
+}
+
+.btn-primary {
+  background-color: #c62828;
+  border-color: #c62828;
+}
+
+.btn-primary:hover {
+  background-color: #b71c1c;
+  border-color: #b71c1c;
+}
+
+.card {
+  border-radius: 0.9rem;
+}
+
+.navbar {
+  background: linear-gradient(90deg, rgba(30, 30, 30, 0.98), rgba(16, 16, 16, 0.98));
+}
+
+.modal-backdrop {
+  opacity: 0.6 !important;
+}
